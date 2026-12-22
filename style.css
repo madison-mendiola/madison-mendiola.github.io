@@ -36,3 +36,9 @@ header{position:sticky;top:0;z-index:5;background:#fff6;backdrop-filter:blur(12p
 .featured .card{min-height:22rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;background:#fbeee6}
 .featured .button:hover{background:#fbeee6}
 footer{font-size:1.6rem}
+header{height:5rem;flex-wrap:nowrap;background:none;backdrop-filter:none;isolation:isolate}
+header::before{content:"";position:absolute;inset:0 0 -2rem;z-index:-1;pointer-events:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);mask-image:linear-gradient(#000 50%,transparent);-webkit-mask-image:linear-gradient(#000 50%,transparent)}
+.mono{align-items:center}.mono img{width:2rem;height:2rem}.mono span{padding-left:0;transition:max-width .4s,padding .4s}
+.mono:hover span,.mono:focus-visible span{padding-left:.5rem}
+.hero{margin-top:-5rem;padding-top:5rem;min-height:100vh;min-height:100dvh}
+@media(max-width:560px){header{padding:1rem .75rem}nav{gap:.75rem;font-size:.9rem}.mono span{display:none}}
