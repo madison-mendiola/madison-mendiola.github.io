@@ -1,8 +1,7 @@
 :root{--ink:#000;--a:#fef5ec;--b:#ffdfc9;--c:#f3d3bc;--card:#ffffff66}
-:root.dark{--ink:#fbeee4;--a:#2b211f;--b:#1f1719;--c:#38261f;--card:#ffffff0d;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 body{font:300 1.1rem/1.75 Poppins,sans-serif;letter-spacing:.04em;color:var(--ink);min-height:100vh;
- background:radial-gradient(at 40% 0,var(--a),transparent 55%),linear-gradient(120deg,var(--b) 30%,var(--a) 65%,var(--c));background-color:var(--b)}
+ background:radial-gradient(circle at var(--x,40%) var(--y,10%),var(--a),transparent 45%),linear-gradient(120deg,var(--b) 30%,var(--a) 65%,var(--c));background-color:var(--b);background-attachment:fixed}
 h1,h2,h3,.mono{font-family:"Playfair Display",serif;letter-spacing:0;line-height:1.2}
 h1{font-size:clamp(2.4rem,5vw,3.6rem);margin-bottom:1.5rem}
 h2{margin:2.5rem 0 1rem}
@@ -11,12 +10,10 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 nav{display:flex;flex-wrap:wrap;gap:clamp(1rem,3vw,2.5rem);align-items:center}
 nav a{text-decoration:none;background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;transition:background-size .25s}
 nav a:hover,nav a[aria-current]{background-size:100% 1px}
-.mono{font-size:2rem;text-decoration:none;display:flex}
+.mono{font-size:1.5rem;font-weight:400;text-decoration:none;display:flex}
 .mono span{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .4s}
 @media(hover:hover){.mono:hover span{max-width:8em}}
 .mono:focus-visible span{max-width:8em}
-#theme{background:none;border:0;color:inherit;font-size:1.8rem;cursor:pointer;transition:transform .4s}
-#theme:hover{transform:rotate(-25deg)}
 main{width:min(100% - 3rem,60rem);margin:auto;padding:3rem 0 6rem}
 .hero{min-height:70vh;display:flex;flex-direction:column;justify-content:center}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.25rem}
@@ -29,3 +26,13 @@ footer{position:fixed;right:1.5rem;bottom:1rem;display:flex;gap:1.25rem;font-siz
 footer a{text-decoration:none;transition:transform .2s}footer a:hover{transform:translateY(-4px)}
 .in{font-weight:500}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+header{position:sticky;top:0;z-index:5;background:#fff6;backdrop-filter:blur(12px)}
+.home main{width:100%;padding:0}
+.hero,.wrap{width:min(100% - 3rem,60rem);margin:auto}
+.hero{min-height:calc(100vh - 5rem)}
+.featured{background:#fff;padding:5rem 0 7rem}
+.featured h2{margin-top:0}
+.featured .cards{grid-template-columns:1fr;gap:2.5rem}
+.featured .card{min-height:22rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;background:#fbeee6}
+.featured .button:hover{background:#fbeee6}
+footer{font-size:1.6rem}
