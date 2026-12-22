@@ -44,3 +44,8 @@ header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-web
 .mono:hover span,.mono:focus-visible span{padding-left:.5rem}
 .hero{margin-top:-5rem;padding-top:5rem;min-height:100vh;min-height:100dvh}
 @media(max-width:560px){header{padding:1rem .75rem}nav{gap:.75rem;font-size:.9rem}.mono span{display:none}}
+.mono img{width:1.45rem;height:1.45rem}
+.hero{padding-top:0}
+.hero h1{font-size:clamp(2.1rem,4vw,3rem)}
+.hero p{font-size:1rem}
+@media(min-width:900px){.hero{position:relative;left:-3rem}}
