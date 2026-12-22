@@ -26,7 +26,7 @@ footer{position:fixed;right:1.5rem;bottom:1rem;display:flex;gap:1.25rem;font-siz
 footer a{text-decoration:none;transition:transform .2s}footer a:hover{transform:translateY(-4px)}
 .in{font-weight:500}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-header{position:sticky;top:0;z-index:5;background:#fff6;backdrop-filter:blur(12px)}
+header{position:sticky;top:0;z-index:5}
 .home main{width:100%;padding:0}
 .hero,.wrap{width:min(100% - 3rem,60rem);margin:auto}
 .hero{min-height:calc(100vh - 5rem)}
@@ -36,9 +36,11 @@ header{position:sticky;top:0;z-index:5;background:#fff6;backdrop-filter:blur(12p
 .featured .card{min-height:22rem;display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;background:#fbeee6}
 .featured .button:hover{background:#fbeee6}
 footer{font-size:1.6rem}
-header{height:5rem;flex-wrap:nowrap;background:none;backdrop-filter:none;isolation:isolate}
-header::before{content:"";position:absolute;inset:0 0 -2rem;z-index:-1;pointer-events:none;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);mask-image:linear-gradient(#000 50%,transparent);-webkit-mask-image:linear-gradient(#000 50%,transparent)}
-.mono{align-items:center}.mono img{width:2rem;height:2rem}.mono span{padding-left:0;transition:max-width .4s,padding .4s}
+header{height:5rem;flex-wrap:nowrap;isolation:isolate}
+header::before,header::after{content:"";position:absolute;inset:0 0 -3rem;z-index:-1;pointer-events:none}
+header::before{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(#000,transparent 75%);mask-image:linear-gradient(#000,transparent 75%)}
+.mono{align-items:center}.mono img{width:1.25rem;height:1.25rem}.mono span{padding-left:0;transition:max-width .4s,padding .4s}
 .mono:hover span,.mono:focus-visible span{padding-left:.5rem}
 .hero{margin-top:-5rem;padding-top:5rem;min-height:100vh;min-height:100dvh}
 @media(max-width:560px){header{padding:1rem .75rem}nav{gap:.75rem;font-size:.9rem}.mono span{display:none}}
