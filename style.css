@@ -124,3 +124,10 @@ body.project{background:#fff}
 .case .browser video{display:block;border-radius:0;box-shadow:none}
 .center .button{padding:.2rem 1.1rem;border-radius:6px}
 .work .button:hover,.center .button:hover{background:#fbd5d0}
+.project .back{position:sticky;top:5rem;z-index:4;background:#fffd;border-radius:6px;padding:0 .4rem;margin-left:-.4rem}
+.facts dt,.facts h2{color:#D6B198;font-weight:800}
+.facts dt{margin-bottom:.1rem}.facts h2{margin-bottom:.1rem}
+.case{font-size:.95rem}.case blockquote{font-size:.95rem}
+.three img{aspect-ratio:2/1;object-fit:cover;object-position:left top;display:block}
+.center{margin-top:3.5rem}
+.work .button:hover,.center .button:hover{background:#FBEDE6}
