@@ -150,3 +150,7 @@ body.project{background:#fff}
 }
 .project header::before,.project header::after{inset:0 0 -.5rem}
 @media(min-width:761px){.project .intro{margin-top:1.5rem}}
+.case dl div:last-child{flex-basis:100%}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.25rem;margin-top:1.5rem}
+@media(min-width:900px){.phones{grid-template-columns:repeat(5,1fr)}}
+.case .phones figure{margin:0}.phones img{aspect-ratio:2/3;object-fit:cover;object-position:top}.case .phones figcaption{text-align:left;margin-top:.5rem}
