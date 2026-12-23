@@ -155,3 +155,8 @@ body.project{background:#fff}
 @media(min-width:900px){.phones{grid-template-columns:repeat(5,1fr)}}
 .case .phones figure{margin:0}.phones img{aspect-ratio:2/3;object-fit:cover;object-position:top}.case .phones figcaption{text-align:left;margin-top:.5rem}
 .case video.phone{display:block;width:100%;max-width:19rem;margin:2rem auto 0;box-shadow:none}
+.scen{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1rem 0}
+.scen div{background:#fdf5ef;border-radius:12px;padding:1rem 1.25rem}.case .scen h3{margin:0 0 .25rem}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.5rem;margin-top:1.5rem}
+@media(min-width:760px){.shots{grid-template-columns:repeat(3,1fr);max-width:52rem;margin-inline:auto}}
+.case .shots figure{margin:0}.case .shots figcaption{text-align:left;margin-top:.5rem}
