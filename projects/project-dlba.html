@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DLBA Compliance Portal | Madison</title>
+<link rel="icon" type="image/png" href="../images/star.png?v=4">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=17">
+<script src="../script.js?v=7" defer></script>
+</head>
+<body class="project">
+<header>
+<a class="mono" href="../index.html" aria-label="Madison, home"><img src="../images/star.png" alt=""></a>
+<nav><a href="../projects.html" aria-current=page>projects</a><a href="../resume.html">resume</a><a href="../writing.html">writing</a><a href="../about.html">about</a></nav>
+</header>
+<main>
+<a class="back" href="../projects.html" onclick="if(document.referrer.startsWith(location.origin)){history.back();return false}">← back to projects</a>
+<article class="case">
+<div class="intro"><h1>DLBA Compliance Portal</h1><p>One place for Detroit homeowners and compliance representatives to track a home renovation.</p></div>
+<div class="facts"><dl><div><dt>Timeline</dt><dd>Sep–Dec 2026</dd></div><div><dt>Team</dt><dd>3 people</dd></div><div><dt>Tools</dt><dd>Figma</dd></div><div><dt>Methods</dt><dd>UX design, service design, strategic design, user interviews, data integration, front-end and back-end development</dd></div></dl>
+<h2>Overview</h2>
+<p>People who buy Detroit Land Bank Authority (DLBA) homes must meet compliance requirements, often within six months. We designed a portal that keeps their progress, records and conversations together.</p>
+</div>
+<h2>Problem</h2>
+<p>Property owners and DLBA compliance representatives must coordinate a time-sensitive process without one clear, shared place to see requirements, submissions, supporting records and the latest messages.</p>
+<ul><li><strong>For owners:</strong> instructions can be confusing, progress is hard to track and the six-month timeline is hard to meet.</li><li><strong>For representatives:</strong> each may track an average of 344 owners, with communication spread across email, text, online forms and phone calls.</li><li><strong>For both:</strong> missed calls, changed contact details and representative handoffs break continuity.</li></ul>
+<h2>Research Process</h2>
+<p>We used site visits, interviews with property owners and compliance representatives, stakeholder mapping, co-creation workshops and scenario development to understand the process from both sides.</p>
+<blockquote>“I can’t imagine someone doing this without my experience.”<br>Property owner interview</blockquote>
+<blockquote>“Learn to not expect a quick response.”<br>Property owner interview</blockquote>
+<h3>What We Found</h3>
+<ul><li><strong>Success depended heavily on the owner.</strong> Personal organization and experience made a large difference.</li><li><strong>Owners wanted one place with clear milestones.</strong></li><li><strong>Representatives wanted more context</strong> behind owners’ requests.</li><li><strong>Extensions are decided case by case,</strong> so staff must balance flexibility with fairness.</li></ul>
+<h2>Prototype Development</h2>
+<p>We started with a checklist, so owners could see what was required, what was approved and what to do next.</p>
+<p>Our research showed that a checklist or reminders alone would not be enough. Reminders can’t make up for unclear requirements, missing documents or an undocumented conversation. We expanded the idea into a hub that combines everything an owner may need: progress, records, permits, contractors, messages and notifications. I focused on the front-end design and data integration in Figma.</p>
+<p>The pieces work as one journey: an owner submits a photo, a representative reviews it, any questions happen in messaging and the checklist updates.</p>
+<div class="three"><figure><img src="../images/dlba-checklist.jpg?v=3" alt="Checklist screen"><figcaption><strong>Checklist.</strong> Shows what is approved, pending or denied.</figcaption></figure><figure><img src="../images/dlba-documents.jpg?v=3" alt="Documents screen"><figcaption><strong>Documents.</strong> Keeps photos and records in one place.</figcaption></figure><figure><img src="../images/dlba-messages.jpg?v=3" alt="Messaging screen"><figcaption><strong>Messaging.</strong> Connects owners with their representative.</figcaption></figure><figure><img src="../images/dlba-permits.jpg?v=3" alt="permits screen"><figcaption><strong>Permits.</strong> Tracks documents and each permit’s status.</figcaption></figure><figure><img src="../images/dlba-contractors.jpg?v=3" alt="contractors screen"><figcaption><strong>Contractors.</strong> Lists planned work, contacts and license warnings.</figcaption></figure><figure><img src="../images/dlba-notifications.jpg?v=3" alt="Notifications screen"><figcaption><strong>Notifications.</strong> Flags approvals, denials and new messages.</figcaption></figure></div>
+<h2>Final Prototype</h2>
+<p>This walkthrough shows the portal from a property owner’s point of view.</p>
+<div class="browser"><div class="bar"><i></i><i></i><i></i><span>DLBA Compliance Portal</span></div><video controls muted playsinline preload="metadata" poster="../images/dlba-poster.jpg" src="../files/dlba-demo.mp4" aria-label="Portal demo"></video></div>
+<p class="center"><a class="button" target="_blank" rel="noopener" href="https://www.figma.com/design/GsBdHTrHucS1K740JbxVer/UT-430---Assignment-3">View Figma file</a></p>
+<h2>Reflection and Goal</h2>
+<p>Our theory of change was that if owners and representatives share one organized record, owners will better understand where they stand, representatives will have the context to respond and cases will keep moving, even when contact details or representatives change.</p>
+<p>The long-term goal is for more owners to complete compliance on time and with confidence, while the DLBA gains insight into where people get stuck.</p>
+<h3>Stakeholder Feedback</h3>
+<blockquote>“We can implement this today and we should have implemented it yesterday.”<br>- DLBA employee</blockquote>
+<blockquote>“From a property owner, this looks great and easy to use.”<br>- DLBA client and property owner</blockquote>
+<h3>What Still Needs Testing</h3>
+<p>The idea assumes owners are comfortable using a web tool and representatives will consistently record decisions in it. A pilot would need to test both, including with people who have limited digital confidence and cases that change hands.</p>
+</article>
+</main>
+<footer>
+<a target="_blank" rel="noopener" href="mailto:madmendi@umich.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/madisonmendiola/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+</footer>
+</body>
+</html>
