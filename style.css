@@ -82,3 +82,6 @@ header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-web
 .all a:hover{transform:translateX(6px)}
 .featured h2{font-size:clamp(1.4rem,2.5vw,1.9rem)}
 .all{padding:1.5rem 1rem}
+.case{max-width:46rem;margin:auto}.case figure{margin:2rem 0}.case img{width:100%;border-radius:12px;box-shadow:0 4px 24px #0002}
+.case figcaption{font-size:.85rem;text-align:center}.case dl{display:grid;grid-template-columns:auto 1fr;gap:.25rem 1.5rem}.case dt{font-weight:500}
+.case blockquote{margin:1.5rem 0;padding-left:1rem;border-left:2px solid;font-style:italic}
