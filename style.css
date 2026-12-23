@@ -142,3 +142,9 @@ body.project{background:#fff}
 .case .browser+.center{margin-top:1.25rem}
 .case h3+blockquote{margin-top:0}
 .project h1,.project h2,.project h3{color:#D6B198}
+.project h1{color:#000}
+@media(min-width:761px){
+.project main{padding-top:0}
+.project .back{position:fixed;top:1.6rem;left:max(3.5rem,calc((100% - 72rem)/2));margin:0}
+.project .intro{margin-top:.5rem}
+}
