@@ -148,3 +148,5 @@ body.project{background:#fff}
 .project .back{position:fixed;top:1.6rem;left:max(3.5rem,calc((100% - 72rem)/2));margin:0}
 .project .intro{margin-top:.5rem}
 }
+.project header::before,.project header::after{inset:0 0 -.5rem}
+@media(min-width:761px){.project .intro{margin-top:1.5rem}}
