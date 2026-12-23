@@ -89,3 +89,10 @@ header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-web
 .work .button{margin-top:.75rem;padding:.2rem 1.1rem;border-radius:6px}
 .line{width:4px;margin-left:-2px;border-radius:4px;transform:none;bottom:auto;height:calc(var(--p,1)*100%)}
 .back{display:inline-block;margin-bottom:1.5rem;text-decoration:none}.back:hover{text-decoration:underline}
+.hero{width:min(100% - 3rem,max(46rem,76vw))}
+.line{width:2px;margin-left:-1px}
+.work .meta{margin-bottom:1.5rem}
+.work .desc{max-width:28rem;min-height:5.25em;margin-left:auto}
+.work:nth-of-type(even) .desc{margin-left:0}
+.work .button{margin-top:1.5rem}
+@media(max-width:760px){.work .desc{margin-left:0;min-height:0}}
