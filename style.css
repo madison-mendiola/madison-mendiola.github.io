@@ -161,3 +161,4 @@ body.project{background:#fff}
 @media(min-width:760px){.shots{grid-template-columns:repeat(3,1fr);max-width:52rem;margin-inline:auto}}
 .case .shots figure{margin:0}.case .shots figcaption{text-align:left;margin-top:.5rem}
 .case p+p.center{margin-top:1rem}
+.case video.game{border-radius:1.5rem;box-shadow:0 6px 30px #0003}.case video.game+.center{margin-top:1.25rem}
