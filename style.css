@@ -140,3 +140,4 @@ body.project{background:#fff}
 .case .browser+.center{margin-top:2.25rem}.case .three{margin-top:1.5rem}
 .case .browser{margin-top:2rem}
 .case .browser+.center{margin-top:1.25rem}
+.case h3+blockquote{margin-top:0}
