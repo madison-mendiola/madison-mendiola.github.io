@@ -96,3 +96,6 @@ header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-web
 .work:nth-of-type(even) .desc{margin-left:0}
 .work .button{margin-top:1.5rem}
 @media(max-width:760px){.work .desc{margin-left:0;min-height:0}}
+.works{isolation:isolate}
+.work:nth-of-type(even)::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:#fafafa;z-index:-1}
+.work{position:relative}
