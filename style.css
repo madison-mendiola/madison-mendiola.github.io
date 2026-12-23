@@ -138,3 +138,5 @@ body.project{background:#fff}
 .center .button{padding:.45rem 1.6rem;font-size:1.05rem}
 @media(max-width:760px){.project main{width:min(100% - 3rem,72rem)}.project .back{top:5rem}}
 .case .browser+.center{margin-top:2.25rem}.case .three{margin-top:1.5rem}
+.case .browser{margin-top:2rem}
+.case .browser+.center{margin-top:1.25rem}
