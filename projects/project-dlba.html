@@ -7,10 +7,10 @@
 <link rel="icon" type="image/png" href="../images/star.png?v=4">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500&display=swap">
-<link rel="stylesheet" href="../style.css?v=10">
+<link rel="stylesheet" href="../style.css?v=12">
 <script src="../script.js?v=7" defer></script>
 </head>
-<body>
+<body class="project">
 <header>
 <a class="mono" href="../index.html" aria-label="Madison, home"><img src="../images/star.png" alt=""></a>
 <nav><a href="../projects.html" aria-current=page>projects</a><a href="../resume.html">resume</a><a href="../writing.html">writing</a><a href="../about.html">about</a></nav>
@@ -18,29 +18,22 @@
 <main>
 <a class="back" href="../projects.html" onclick="if(document.referrer.startsWith(location.origin)){history.back();return false}">← Back</a>
 <article class="case">
-<h1>DLBA Compliance Portal</h1>
-<p>One place for Detroit homeowners and compliance representatives to track a home renovation.</p>
-<figure><img src="../images/dlba-card.jpg" alt="Vacant houses in need of repair"></figure>
-<dl><dt>My role</dt><dd>[Add what you personally did]</dd><dt>Timeline</dt><dd>Fall 2026</dd><dt>Team</dt><dd>3 people, UT 430: Strategic Design and Urban Systems</dd><dt>Skills</dt><dd>Strategic, service and UX design, data integration, Figma, development</dd></dl>
+<div class="intro"><h1>DLBA Compliance Portal</h1><p>One place for Detroit homeowners and compliance representatives to track a home renovation.</p></div>
+<video controls muted playsinline preload="metadata" poster="../images/dlba-poster.jpg" src="../files/dlba-demo.mp4" aria-label="Portal demo"></video>
+<dl><div><dt>Timeline</dt><dd>Sep–Dec 2026</dd></div><div><dt>Team</dt><dd>3 people</dd></div><div><dt>Tools</dt><dd>Figma</dd></div><div><dt>My role</dt><dd>Front-end design and data integration in Figma</dd></div></dl>
 <h2>Overview</h2>
-<p>People who buy Detroit Land Bank Authority (DLBA) homes must meet compliance requirements, often on a six-month timeline. We proposed a hub with a milestone checklist, a document tracker and messaging.</p>
+<p>People who buy Detroit Land Bank Authority (DLBA) homes must meet compliance requirements, often within six months. We designed a portal that keeps their progress, records and conversations together.</p>
 <h2>Neither side had a shared record</h2>
-<p>Instructions were confusing, calls were missed and representatives changed. Representatives each tracked an average of 344 property owners across email, text, phone and online submissions.</p>
-<blockquote>“I can’t imagine someone doing this without my experience.”<br>Property owner</blockquote>
-<h2>Both wanted clarity on status and next steps</h2>
-<p>Through site visits, interviews, stakeholder mapping and co-creation workshops, we found that owners wanted one place with clear milestones, and representatives wanted more context behind owners’ requests.</p>
-<h2>We connected the tools into one system</h2>
-<figure><img src="../images/dlba-system.png" alt="System diagram"><figcaption>System diagram</figcaption></figure>
-<h2>From prototype to portal</h2>
-<figure><img src="../images/dlba-early.png" alt="Early prototype with a compliance score"><figcaption>Early prototype with a compliance score</figcaption></figure>
-<figure><img src="../images/dlba-permits.png" alt="Permit tracker"><figcaption>Permit tracker</figcaption></figure>
-<figure><img src="../images/dlba-notifications.png" alt="Notifications with next steps"><figcaption>Notifications with next steps</figcaption></figure>
-<p><a class="button" target="_blank" rel="noopener" href="https://www.figma.com/design/GsBdHTrHucS1K740JbxVer/UT-430---Assignment-3">View the Figma file</a></p>
-<h2>Stakeholders saw it as usable</h2>
-<blockquote>“We can implement this today and we should have implemented it yesterday.”<br>Stakeholder feedback</blockquote>
-<h2>Takeaway</h2>
-<p>Putting information and resources in one place makes the process clearer. A next step would be a DLBA pilot to test whether it reduces avoidable delays.</p>
-<a class="button" href="project-football-vip.html">Next project →</a>
+<ul><li>Homeowners found the instructions confusing and progress hard to track.</li><li>Calls were missed, contact details changed and representatives were reassigned.</li><li>Representatives each tracked an average of 344 property owners.</li></ul>
+<h2>The solution</h2>
+<div class="three"><figure><a target="_blank" rel="noopener" href="../images/dlba-checklist.jpg"><img src="../images/dlba-checklist.jpg" alt="Checklist screen"></a><figcaption><strong>Checklist.</strong> Shows what is approved, pending or denied.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/dlba-documents.jpg"><img src="../images/dlba-documents.jpg" alt="Documents screen"></a><figcaption><strong>Documents.</strong> Keeps photos and records in one place.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/dlba-messages.jpg"><img src="../images/dlba-messages.jpg" alt="Messaging screen"></a><figcaption><strong>Messaging.</strong> Connects owners with their representative.</figcaption></figure></div>
+<h2>From research to design</h2>
+<p>We used site visits, interviews, stakeholder mapping and co-creation workshops.</p>
+<ul><li><strong>Owners wanted clear milestones</strong>, so we designed a progress checklist.</li><li><strong>Representatives wanted more context</strong>, so we organized each owner’s records together.</li><li><strong>Both sides were unsure of next steps</strong>, so we added messaging and notifications.</li></ul>
+<h2>Stakeholder feedback</h2>
+<blockquote>“We can implement this today and we should have implemented it yesterday.”</blockquote>
+<blockquote>“From a property owner, this looks great and easy to use.”</blockquote>
+<p class="center"><a class="button" target="_blank" rel="noopener" href="https://www.figma.com/design/GsBdHTrHucS1K740JbxVer/UT-430---Assignment-3">View Figma file</a></p>
 </article>
 </main>
 <footer>

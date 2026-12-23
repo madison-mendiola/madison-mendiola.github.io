@@ -97,5 +97,14 @@ header::after{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-web
 .work .button{margin-top:1.5rem}
 @media(max-width:760px){.work .desc{margin-left:0;min-height:0}}
 .works{isolation:isolate}
-.work:nth-of-type(even)::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:#FFFBF8;z-index:-1}
+.work:nth-of-type(even)::before{content:"";position:absolute;top:0;bottom:0;left:calc(50% - 50vw);width:100vw;background:#fafafa;z-index:-1}
 .work{position:relative}
+body.project{background:#fff}
+.project main{width:min(100% - 3rem,72rem);padding-top:1rem}
+.project .case{max-width:none}
+.intro{padding:2rem;border-radius:12px;background:linear-gradient(90deg,#fbe0cd,#fef7f2);margin-bottom:2rem}.intro h1{margin-bottom:.5rem}
+.case video{width:100%;border-radius:12px;box-shadow:0 4px 24px #0002}
+.case dl{display:flex;flex-wrap:wrap;gap:1.5rem 3rem;margin-top:2rem}.case dd{margin:0}
+.case ul{padding-left:1.25rem}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}.three figure{margin:0}.case .three figcaption{text-align:left;margin-top:.5rem}
+.center{text-align:center}
