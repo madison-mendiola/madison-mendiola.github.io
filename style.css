@@ -113,3 +113,14 @@ body.project{background:#fff}
 .case h2{margin:2.5rem 0 .5rem}.case h3{margin:1.75rem 0 .25rem}.case h2+p,.case h2+ul,.case h3+p{margin-top:0}
 .facts{background:#fbeee6;box-shadow:0 0 0 100vmax #fbeee6;clip-path:inset(0 -100vmax);padding:2rem 0}
 .facts dl{margin-top:0}.facts dt,.facts h2{color:#8a4f30}.facts h2{margin-top:1.5rem;font-size:1.25rem}
+.facts{background:#fdf5ef;box-shadow:0 0 0 100vmax #fdf5ef}
+.facts dt,.facts h2{font:700 .95rem/1.4 Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#a8456a}
+.facts h2{margin:1.5rem 0 .5rem}.facts dt{margin-bottom:.5rem}
+@media(min-width:760px){.three{grid-template-columns:repeat(3,1fr)}}
+.browser{border-radius:12px;overflow:hidden;box-shadow:0 6px 30px #0003;border:1px solid #ddd}
+.bar{display:flex;align-items:center;gap:.5rem;padding:.6rem 1rem;background:#eee}
+.bar i{width:.7rem;height:.7rem;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
+.bar span{margin:0 auto;padding:0 3rem;background:#fff;border-radius:6px;font-size:.8rem}
+.case .browser video{display:block;border-radius:0;box-shadow:none}
+.center .button{padding:.2rem 1.1rem;border-radius:6px}
+.work .button:hover,.center .button:hover{background:#fbd5d0}
