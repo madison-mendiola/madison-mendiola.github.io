@@ -108,3 +108,8 @@ body.project{background:#fff}
 .case ul{padding-left:1.25rem}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.5rem}.three figure{margin:0}.case .three figcaption{text-align:left;margin-top:.5rem}
 .center{text-align:center}
+.intro{padding:0;background:none;margin-bottom:1.5rem}
+.project h1{font-size:clamp(1.8rem,3.5vw,2.5rem)}
+.case h2{margin:2.5rem 0 .5rem}.case h3{margin:1.75rem 0 .25rem}.case h2+p,.case h2+ul,.case h3+p{margin-top:0}
+.facts{background:#fbeee6;box-shadow:0 0 0 100vmax #fbeee6;clip-path:inset(0 -100vmax);padding:2rem 0}
+.facts dl{margin-top:0}.facts dt,.facts h2{color:#8a4f30}.facts h2{margin-top:1.5rem;font-size:1.25rem}
