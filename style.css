@@ -141,3 +141,4 @@ body.project{background:#fff}
 .case .browser{margin-top:2rem}
 .case .browser+.center{margin-top:1.25rem}
 .case h3+blockquote{margin-top:0}
+.project h1,.project h2,.project h3{color:#D6B198}
