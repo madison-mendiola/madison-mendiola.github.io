@@ -131,3 +131,9 @@ body.project{background:#fff}
 .three img{aspect-ratio:2/1;object-fit:cover;object-position:left top;display:block}
 .center{margin-top:3.5rem}
 .work .button:hover,.center .button:hover{background:#FBEDE6}
+.project main{width:min(100% - 7rem,72rem)}
+.project .back{top:1.6rem;z-index:6;background:none;padding:0;margin-left:0}
+.three img{aspect-ratio:1440/693;object-fit:contain;width:100%;height:auto}
+.center{margin-top:2.25rem}
+.center .button{padding:.45rem 1.6rem;font-size:1.05rem}
+@media(max-width:760px){.project main{width:min(100% - 3rem,72rem)}.project .back{top:5rem}}
