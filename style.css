@@ -160,3 +160,4 @@ body.project{background:#fff}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.5rem;margin-top:1.5rem}
 @media(min-width:760px){.shots{grid-template-columns:repeat(3,1fr);max-width:52rem;margin-inline:auto}}
 .case .shots figure{margin:0}.case .shots figcaption{text-align:left;margin-top:.5rem}
+.case p+p.center{margin-top:1rem}
