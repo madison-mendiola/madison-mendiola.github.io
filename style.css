@@ -169,3 +169,6 @@ body.project{background:#fff}
 @media(min-width:760px){.side{display:grid;grid-template-columns:1fr 20rem;gap:2rem;align-items:start}}
 .case .side figure{margin:1rem 0}.side .case h3{margin-top:0}
 @media(min-width:760px){.side{grid-template-columns:2fr 1fr}}
+.resume{text-align:center}.resume .button{margin:1.25rem 0 2rem;padding:.45rem 1.6rem;border-radius:6px}.resume .button:hover{background:#FBEDE6}
+.resume img{display:block;width:100%;max-width:52rem;margin:0 auto 2rem;background:#fff;box-shadow:0 4px 30px #0003;border-radius:4px}
+.resume h1{margin-bottom:.5rem}
