@@ -166,3 +166,5 @@ body.project{background:#fff}
 #cfb circle{fill:#a8456a;stroke:#fff;cursor:pointer}#cfb circle:hover,#cfb circle:focus{fill:#000;outline:none}#cfb .dim{opacity:.12;pointer-events:none}
 #cfb line{stroke:#000;stroke-opacity:.45;pointer-events:none}#info{min-height:4.5em}
 .bars div{display:flex;align-items:center;gap:.5rem;margin:.3rem 0;font-size:.85rem}.bars span{width:8.5rem}.bars i{height:.9rem;background:#D6B198;border-radius:4px}
+@media(min-width:760px){.side{display:grid;grid-template-columns:1fr 20rem;gap:2rem;align-items:start}}
+.case .side figure{margin:1rem 0}.side .case h3{margin-top:0}
