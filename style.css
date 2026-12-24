@@ -172,3 +172,4 @@ body.project{background:#fff}
 .resume{text-align:center}.resume .button{margin:1.25rem 0 2rem;padding:.45rem 1.6rem;border-radius:6px}.resume .button:hover{background:#FBEDE6}
 .resume img{display:block;width:100%;max-width:52rem;margin:0 auto 2rem;background:#fff;box-shadow:0 4px 30px #0003;border-radius:4px}
 .resume h1{margin-bottom:.5rem}
+.resume h1{font-size:2rem;margin-bottom:1.25rem}.resume .button{margin:0 0 1.5rem}
