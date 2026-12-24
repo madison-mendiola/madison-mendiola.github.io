@@ -168,3 +168,4 @@ body.project{background:#fff}
 .bars div{display:flex;align-items:center;gap:.5rem;margin:.3rem 0;font-size:.85rem}.bars span{width:8.5rem}.bars i{height:.9rem;background:#D6B198;border-radius:4px}
 @media(min-width:760px){.side{display:grid;grid-template-columns:1fr 20rem;gap:2rem;align-items:start}}
 .case .side figure{margin:1rem 0}.side .case h3{margin-top:0}
+@media(min-width:760px){.side{grid-template-columns:2fr 1fr}}
