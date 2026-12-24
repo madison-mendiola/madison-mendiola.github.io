@@ -199,3 +199,6 @@ body.plain{background:#fff}.work-index{width:min(100% - 3rem,72rem);padding-top:
 body.home{--a:#fef0e4;--b:#ffd2b3;--c:#efc0a5}
 .case iframe.figma{width:100%;height:75vh;min-height:28rem;border:1px solid #ddd;border-radius:12px;margin-top:1rem}
 .case iframe.figma+.center{margin-top:1.25rem}.case .center .button{margin:.25rem}
+body.soft{--a:#fff8f1;--b:#fee6d6;--c:#f7ddcc}
+.writing{padding-top:3rem}.writing h1{text-align:center;font-size:2.3rem;margin-bottom:2.25rem}
+.case iframe.figma{height:88vh;min-height:34rem}
