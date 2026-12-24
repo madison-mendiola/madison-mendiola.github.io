@@ -3,21 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Projects | Madison</title>
+<title>Projects | Madison Mendiola</title>
 <link rel="icon" type="image/png" href="images/star.png?v=4">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500&display=swap">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=41">
 <script src="script.js?v=7" defer></script>
 </head>
-<body>
+<body class="plain">
 <header>
 <a class="mono" href="index.html" aria-label="Madison, home"><img src="images/star.png" alt=""></a>
 <nav><a href="projects.html" aria-current=page>projects</a><a href="resume.html">resume</a><a href="writing.html">writing</a><a href="about.html">about</a></nav>
 </header>
-<main>
-<h1>Projects</h1><div class="cards"><a class="card" href="projects/project-dlba.html"><h3>DLBA Compliance Portal</h3><p>A shared hub that helps Detroit homeowners and representatives track renovation compliance.</p></a><a class="card" href="projects/project-football-vip.html"><h3>Michigan Football VIP Experience</h3><p>An app prototype for season ticket holders, shaped by interviews and usability testing.</p></a><a class="card" href="projects/project-foresight.html"><h3>Ann Arbor 2035</h3><p>Four possible futures and a game about making policy decisions.</p></a><a class="card" href="projects/project-data.html"><h3>College Football Network Analysis</h3><p>Mapped 2024 season matchups to find patterns within and between conferences.</p></a><a class="card" href="projects/project-ux.html"><h3>OpenDoor</h3><p>Helping new moms in Detroit find and apply to programs they may not know about.</p></a></div>
+<main class="work-index">
+<h1>Projects</h1>
+<div class="filters"><button data-f="" aria-pressed="true">All</button><button data-f="ux" aria-pressed="false">UX &amp; Product</button><button data-f="data" aria-pressed="false">Data</button><button data-f="strategy" aria-pressed="false">Strategy</button></div>
+<div class="tiles"><a class="tile" data-tags="ux strategy" href="projects/project-dlba.html"><span class="pic"><img src="images/dlba-card.jpg" alt=""></span><h2>DLBA Compliance Portal</h2><p class="meta">Fall 2026</p><p>Tracking home renovation compliance in one place.</p><p class="tags"><span>UX &amp; Product</span><span>Strategy</span></p></a><a class="tile" data-tags="ux" href="projects/project-football-vip.html"><span class="pic"><img src="images/michigan.jpg" alt=""></span><h2>Michigan Football VIP Experience</h2><p class="meta">Winter 2026</p><p>A digital home for season ticket benefits.</p><p class="tags"><span>UX &amp; Product</span></p></a><a class="tile" data-tags="strategy" href="projects/project-foresight.html"><span class="pic"><img src="images/ann-arbor.jpg" alt=""></span><h2>Ann Arbor 2035</h2><p class="meta">Winter 2026</p><p>Four possible futures and a decision game.</p><p class="tags"><span>Strategy</span></p></a><a class="tile" data-tags="data" href="projects/project-data.html"><span class="pic"><img src="images/football.jpg" alt=""></span><h2>College Football Network Analysis</h2><p class="meta">Fall 2025</p><p>Mapping who played whom in 2024.</p><p class="tags"><span>Data</span></p></a><a class="tile" data-tags="ux strategy" href="projects/project-ux.html"><span class="pic"><img src="images/detroit.jpg" alt=""></span><h2>OpenDoor</h2><p class="meta">Winter 2026</p><p>Helping new moms find and apply for support.</p><p class="tags"><span>UX &amp; Product</span><span>Strategy</span></p></a><a class="tile" data-tags="ux" href="projects/project-maizetix.html"><span class="pic"><img src="images/maizetix.jpg" alt=""></span><h2>MaizeTix Mobile Redesign</h2><p class="meta">Fall 2025</p><p>Research-led improvements to ticket buying.</p><p class="tags"><span>UX &amp; Product</span></p></a><a class="tile" data-tags="data" href="projects/project-chicago.html"><span class="pic"><img src="images/chicago.jpg" alt=""></span><h2>911: Chicago</h2><p class="meta">Fall 2025</p><p>Who can reach emergency services?</p><p class="tags"><span>Data</span></p></a><a class="tile" data-tags="ux" href="projects/project-reading-room.html"><span class="pic"><img src="images/reading-room.jpg" alt=""></span><h2>The Reading Room</h2><p class="meta">Fall 2026</p><p>A bookstore organized by ideas.</p><p class="tags"><span>UX &amp; Product</span></p></a><a class="tile" data-tags="ux" href="projects/project-theride.html"><span class="pic"><img src="images/theride.jpg" alt=""></span><h2>TheRide App</h2><p class="meta">Fall 2025</p><p>A transit app informed by riders.</p><p class="tags"><span>UX &amp; Product</span></p></a><a class="tile" data-tags="ux" href="projects/project-usual.html"><span class="pic"><img src="images/usual.jpg" alt=""></span><h2>The Usual</h2><p class="meta">Fall 2026</p><p>Your regular orders, remembered.</p><p class="tags"><span>UX &amp; Product</span></p></a></div>
 </main>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.tile').forEach(t=>{t.hidden=b.dataset.f!==''&&!t.dataset.tags.split(' ').includes(b.dataset.f);
+    if(!t.hidden&&!matchMedia('(prefers-reduced-motion: reduce)').matches)t.animate([{opacity:0},{opacity:1}],250)});
+});
+</script>
 <footer>
 <a target="_blank" rel="noopener" href="mailto:madmendi@umich.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
 <a target="_blank" rel="noopener" href="https://www.linkedin.com/in/madisonmendiola/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
