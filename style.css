@@ -205,3 +205,5 @@ body.soft{--a:#fff8f1;--b:#fee6d6;--c:#f7ddcc}
 .tbl{overflow-x:auto;margin:1rem 0}.tbl table{width:100%;border-collapse:collapse;font-size:.85rem}.tbl th,.tbl td{padding:.35rem .6rem;text-align:left;border-bottom:1px solid #ddd}.tbl th{background:#fdf5ef;font-weight:500}
 .case p+p,.about .bio p+p{margin-top:1rem}
 @media(min-width:760px){.case.wide .side{grid-template-columns:1fr 1fr}}
+@media(min-width:760px){.case.wide .side{grid-template-columns:2fr 1fr}}
+@media(min-width:760px){.case.wide .side{grid-template-columns:3fr 2fr}}
