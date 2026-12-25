@@ -7,7 +7,7 @@
 <link rel="icon" type="image/png" href="../images/star.png?v=4">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=44">
+<link rel="stylesheet" href="../style.css?v=45">
 <script src="../script.js?v=7" defer></script>
 </head>
 <body class="project">
@@ -22,10 +22,20 @@
 <div class="facts"><dl><div><dt>Timeline</dt><dd>Nov–Dec 2025</dd></div><div><dt>Tools</dt><dd>Python, GIS, ArcGIS</dd></div><div><dt>Methods</dt><dd>Network analysis, spatial analysis, degree, density and betweenness centrality</dd></div></dl>
 <h2>Overview</h2>
 <p>I studied access to emergency services across Chicago’s 77 community areas and identified roads that act as choke points.</p></div>
+<h2>Questions</h2>
+<p>Growing up in a quieter suburb of Minneapolis, I didn’t think much about emergency response until that changed around 2020. I wanted to understand who can be reached easily when something goes wrong.</p>
+<ul><li><strong>Access:</strong> how does the road network affect how quickly help can reach an area?</li><li><strong>Coverage:</strong> which neighborhoods have many facilities, and which have few or none?</li><li><strong>Equity:</strong> are lower-income residents and communities of color disproportionately affected?</li></ul>
 <h2>Data and Method</h2>
-<p>I built a spatial network of 156 emergency facilities and more than 77,000 road segments using Chicago Open Data and OpenStreetMap, then mapped facilities against race, income and population density.</p>
+<div class="side"><div><p>I combined fire station, police station and hospital data from the Chicago Open Data Portal with roads from OpenStreetMap. In Python, each of the 156 facilities was snapped to the road network, with road segments as the connections between them.</p>
+<p>I measured degree, density, distance and betweenness centrality, then mapped facilities against neighborhood demographics in ArcGIS. The network included 92 fire stations, 41 hospitals and 23 police stations.</p></div><figure><a target="_blank" rel="noopener" href="../images/911-facilities.jpg"><img src="../images/911-facilities.jpg" alt="Emergency facilities across Chicago"></a><figcaption>Emergency facilities across Chicago</figcaption></figure></div>
 <h2>Key Findings</h2>
-<ul><li>Ten neighborhoods had no emergency facilities, and coverage was concentrated near downtown.</li><li>Hospitals clustered in wealthier, mostly white North Side areas.</li><li>About 12 largely Latino neighborhoods, home to more than 300,000 residents, had one hospital.</li></ul>
+<div class="side"><div><h3>A Few Roads Carry Outsized Weight</h3><p>North Milwaukee Avenue had the highest betweenness centrality, meaning many shortest routes run along it. A blockage on a road like this could slow response in several areas at once.</p>
+<h3>Ten Neighborhoods Have No Facilities</h3><p>Of Chicago’s 77 community areas, 10 had no fire station, police station or hospital. Coverage was concentrated nearer downtown.</p></div><figure><a target="_blank" rel="noopener" href="../images/911-roads.jpg"><img src="../images/911-roads.jpg" alt="Top five streets by betweenness centrality"></a><figcaption>Top five streets by betweenness centrality</figcaption></figure></div>
+<div class="side"><div><h3>Hospital Access Is Uneven</h3><p>Hospitals clustered in wealthier, mostly white North Side areas. About 12 largely Latino neighborhoods, home to more than 300,000 residents, had one hospital.</p></div><figure><a target="_blank" rel="noopener" href="../images/911-demographics.jpg"><img src="../images/911-demographics.jpg" alt="Facilities mapped over neighborhood demographics"></a><figcaption>Facilities mapped over neighborhood demographics</figcaption></figure></div>
+<h2>Reflection</h2>
+<p>The analysis measures network structure and distance, not actual response times. It doesn’t account for traffic, weather or staffing, facility data may be out of date and snapping locations to roads introduces some error.</p>
+<h3>Takeaway</h3>
+<p>Counting facilities isn’t enough to understand access. Where they sit, how roads connect them and who lives nearby all shape whether a city’s safety net reaches people fairly.</p>
 </article>
 </main>
 <footer>
