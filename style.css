@@ -208,3 +208,7 @@ body.soft{--a:#fff8f1;--b:#fee6d6;--c:#f7ddcc}
 @media(min-width:760px){.case.wide .side{grid-template-columns:2fr 1fr}}
 @media(min-width:760px){.case.wide .side{grid-template-columns:3fr 2fr}}
 .key{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem 1rem;list-style:none}.case .key{padding:0;margin-top:.5rem}.key i{display:inline-block;width:1.6rem;height:.8rem;margin-right:.4rem}
+.case .bare img{aspect-ratio:auto;height:auto;border-radius:0;box-shadow:none}
+.writing{width:min(100% - 3rem,52rem)}.papers{list-style:none;padding:0}.papers li{border-top:1px solid #0002}
+.papers a{display:block;text-decoration:none;padding:1.5rem .75rem;border-radius:8px;transition:background .2s}.papers a:hover{background:#FBEDE6}
+.papers h2{font-size:1.35rem;margin:0 0 .25rem}.papers .meta{font-style:italic;font-size:.8rem;margin-bottom:.5rem}.papers p{font-size:.95rem}.papers span{display:inline-block;margin-top:.5rem;font-size:.85rem}
