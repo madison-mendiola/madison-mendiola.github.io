@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TheRide App | Madison Mendiola</title>
+<link rel="icon" type="image/png" href="../images/star.png?v=4">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;500;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=53">
+<script src="../script.js?v=7" defer></script>
+</head>
+<body class="project">
+<header>
+<a class="mono" href="../home.html" aria-label="Madison, home"><img src="../images/star.png" alt=""></a>
+<nav><a href="../projects.html" aria-current=page>projects</a><a href="../writing.html">writing</a><a href="../resume.html">resume</a><a href="../about.html">about</a></nav>
+</header>
+<main>
+<a class="back" href="../projects.html" onclick="if(document.referrer.startsWith(location.origin)){history.back();return false}">← back to projects</a>
+<article class="case">
+<div class="intro"><h1>TheRide App</h1><p>A transit app shaped by how residents ride today.</p></div>
+<div class="facts"><dl><div><dt>Timeline</dt><dd>Fall 2025</dd></div><div><dt>Team</dt><dd>3 people</dd></div><div><dt>Tools</dt><dd>Figma</dd></div><div><dt>Methods</dt><dd>UX research, interviews, user testing, data analysis, journey mapping, information architecture, prototyping</dd></div></dl>
+<h2>Overview</h2>
+<p>A redesign of TheRide’s app that helps Ann Arbor riders plan trips, track buses, buy tickets and see the energy they save. By making the bus easier to use, it aims to encourage more people to choose it over driving.</p></div>
+<h2>Problem</h2>
+<p>Public transportation in Ann Arbor is underused, partly because TheRide’s wayfinding can be confusing and unreliable, which leads people to drive instead. TheRide has sustainability goals, and reaching them depends on more people choosing the bus.</p>
+<p><strong>How might we</strong> encourage more people to choose TheRide by improving the wayfinding experience, leading to a more sustainable community?</p>
+<h2>Research Process</h2>
+<p>We reviewed secondary research, rode the buses to observe for ourselves, interviewed people waiting at stops, had people test the existing app and organized what we learned in a spreadsheet. We focused on two riders: the student and the commuter.</p>
+<h3>What We Found</h3>
+<ul><li><strong>Not knowing the bus’s status</strong> was the most frustrating part.</li><li><strong>The existing app was unintuitive,</strong> and most people relied on Google Maps instead. A missing visual map was a major reason.</li><li><strong>Few people chose routes for sustainability.</strong> They tended to take the fastest one, which usually was also the most energy efficient.</li></ul>
+<h2>Prototype Development</h2>
+<p>We mapped the rider’s journey and information architecture, then designed around three task flows: planning a trip with real-time delays, buying and storing tickets and seeing energy saved compared with driving.</p>
+<p>Since sustainability wasn’t a main motivator, the app puts a useful trip first and adds energy savings and a friends ranking as extra encouragement. It also supports MCard and student discounts. I did about 90% of the Figma prototyping.</p>
+<div class="phones bare"><figure><a target="_blank" rel="noopener" href="../images/tr-routes.png"><img src="../images/tr-routes.png" alt="Route options screen"></a><figcaption><strong>Routes.</strong> Compares options and departure times.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/tr-tracking.png"><img src="../images/tr-tracking.png" alt="Live Tracking screen"></a><figcaption><strong>Live Tracking.</strong> Shows delays and arrival time.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/tr-tickets.png"><img src="../images/tr-tickets.png" alt="Tickets screen"></a><figcaption><strong>Tickets.</strong> Keeps passes and payment together.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/tr-buy.png"><img src="../images/tr-buy.png" alt="Buy screen"></a><figcaption><strong>Buy.</strong> Offers single and multi-day passes.</figcaption></figure><figure><a target="_blank" rel="noopener" href="../images/tr-energy.png"><img src="../images/tr-energy.png" alt="Energy screen"></a><figcaption><strong>Energy.</strong> Compares savings with driving.</figcaption></figure></div>
+<h2>Final Prototype</h2>
+<p>Watch the walkthrough or click through the prototype.</p>
+<video class="phone" controls muted playsinline preload="metadata" poster="../images/tr-poster.png" src="../files/theride-phone.mp4" aria-label="TheRide app walkthrough"></video>
+<p class="center"><a class="button" target="_blank" rel="noopener" href="https://www.figma.com/proto/8qqD26JXiCkpD2flW6q5Cl/A4-RT--SL--MM?node-id=288-343&amp;page-id=288%3A342&amp;starting-point-node-id=288%3A343&amp;scaling=scale-down&amp;content-scaling=fixed">Open Prototype</a></p>
+<h2>Reflection and Goal</h2>
+<p>Our goal was to make riding easier and, in turn, more appealing than driving. Exploratory methods helped pinpoint specific frustrations and plan the wireframes. Interviews gave a broad sense of opinions at the start, but testing the current app with fellow students was the most helpful once we began redesigning.</p>
+<h3>Takeaway</h3>
+<p>The most valuable thing I learned was the full user journey process and how it shapes the rest of the UX/UI process. I came in confident in prototyping, and this project deepened my understanding of iterating with the user in mind.</p>
+</article>
+</main>
+<footer>
+<a target="_blank" rel="noopener" href="mailto:madmendi@umich.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+<a target="_blank" rel="noopener" href="https://www.linkedin.com/in/madisonmendiola/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+</footer>
+</body>
+</html>
