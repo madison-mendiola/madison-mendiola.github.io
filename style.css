@@ -181,7 +181,7 @@ body.project{background:#fff}
 .more h2{margin:2rem 0 1rem}.more ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}.more li{padding:.2rem .9rem;background:#ffffff80;border-radius:2rem}
 .about .button{margin:1rem .5rem 0 0;padding:.3rem 1.2rem;border-radius:6px}.about .button:hover{background:#FBEDE6}
 .bio strong{font-weight:600}
-.about h1{text-align:center;font-size:2.3rem;margin-bottom:.5rem}.about .lede{text-align:center;margin-bottom:2.5rem;font-size:1rem;color:#B77F70;font-weight:500;line-height:1.5;}
+.about h1{text-align:center;font-size:2.3rem;margin-bottom:.5rem}.about .lede{text-align:center;margin-bottom:2.5rem;font-size:1.1rem;color:#A66B60;font-weight:500;line-height:1.4;}
 .more li{transition:transform .2s}.more li:hover{transform:translateY(-3px)}
 body.soft{--a:#fffaf6;--b:#fdeee4;--c:#fae9de}
 body.soft{--a:#fff8f1;--b:#fee6d6;--c:#f7ddcc}
