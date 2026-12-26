@@ -24,7 +24,7 @@
 <h2>Overview</h2>
 <p>I built a network of college football stadiums, where each connection represents a game played between two schools during the 2024 season. I used it to study relationships between teams, compare play within and between conferences and look for patterns that a schedule or standings table can hide.</p></div>
 <h2>Questions</h2>
-<p>At a Big 10 school like Michigan, college football is part of daily life. I wanted to know what shapes who plays whom.</p>
+<p>I’m a pretty big sports fan, so I originally wanted to map NHL teams. I realized that wouldn’t work since the teams all play each other, so their centrality would be the same. College football has so many teams that they couldn’t possibly all play each other, and I found its data faster than college hockey’s, so I went with that.</p>
 <ul><li><strong>Geography:</strong> are nearby teams more likely to play?</li><li><strong>Conferences:</strong> how often do teams play outside them?</li><li><strong>Influence:</strong> do strong programs hold central positions?</li><li><strong>Bridges:</strong> which teams connect separate parts of the network?</li></ul>
 <h2>Data and Method</h2>
 <p>Each of the 106 schools is a node, placed at its football stadium. Each of the 576 unique 2024 matchups is a connection. I cleaned and filtered data from collegefootballdata.com, then analyzed it in SNoMaN.</p>
@@ -37,6 +37,8 @@
 <p>Notre Dame and Penn State played 16 mapped opponents each, followed by Ohio State and Texas with 14. Those four were the 2024 playoff semifinalists, whose extra postseason games added connections.</p>
 <h3>Conferences Are Linked by Outside Games</h3>
 <p>152 of the 576 matchups crossed conference lines. Notre Dame, an independent, connected to 5 different conferences.</p>
+<h3>Pittsburgh Is the Biggest Bridge</h3>
+<p>Betweenness centrality shows how often a school connects other schools that don’t play each other. Pittsburgh ranked highest, with Notre Dame second. I expected Notre Dame since it’s independent and plays schools from all over, but Pittsburgh surprised me.</p>
 <h2>Explore the Network</h2>
 <p>I built this interactive version of my analysis. Hover over or tap a school to see who it played. Hawaii appears at the lower left.</p>
 <label>Conference <select id="conf"><option value="">All</option></select></label>
@@ -45,7 +47,7 @@
 <h2>Reflection</h2>
 <p>Conference membership gives the network its structure, while games outside conferences tie it together. Games against schools outside these 106 are not included, so some schools look less connected than they were.</p>
 <h3>Takeaway</h3>
-<p>A network view shows relationships that standings and schedules hide. It also showed me to read a pattern carefully: a team can look central partly because it succeeded and kept playing.</p>
+<p>I expected the bigger programs to be the bridges, but the list had a lot of schools I didn’t expect, like Cincinnati, the Naval Academy and West Virginia. Influence in this network isn’t only about program size or win percentage, since geography matters too. These schools may not be as well known, but without them the network would be more fragmented.</p>
 </article>
 </main>
 <footer>
